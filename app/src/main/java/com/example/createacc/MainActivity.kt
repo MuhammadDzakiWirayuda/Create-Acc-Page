@@ -1,5 +1,6 @@
 package com.example.createacc
-
+//Muhammad Dzaki Wirayuda
+//23523197
 
 import android.os.Bundle
 import android.widget.Toast
@@ -52,7 +53,7 @@ fun RegistrationScreen() {
 
     val context = LocalContext.current
 
-    // Fungsi untuk membersihkan semua input
+
     val onClearClick: () -> Unit = {
         firstName.value = ""
         lastName.value = ""
